@@ -1,0 +1,105 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&family=Fredoka+One&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Arrière-plan dégradé arc-en-ciel doux */
+    --background: 220 100% 98%;
+    --foreground: 240 10% 15%;
+
+    /* Cartes avec fond blanc pur et ombres colorées */
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 15%;
+
+    /* Couleur primaire: bleu magique vibrant */
+    --primary: 214 100% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Couleur secondaire: vert prairie enchantée */
+    --secondary: 88 50% 53%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Couleurs atténuées avec une teinte colorée */
+    --muted: 220 50% 96%;
+    --muted-foreground: 240 10% 45%;
+
+    /* Accent: violet galaxie mystique */
+    --accent: 262 100% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive: rouge cerise pétillant */
+    --destructive: 14 100% 57%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Bordures et inputs avec teinte colorée */
+    --border: 220 30% 88%;
+    --input: 220 30% 88%;
+    --ring: 214 100% 59%;
+
+    --radius: 1.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-kid-cyan/10 via-kid-purple/5 to-kid-pink/10 text-foreground font-body min-h-screen;
+  }
+
+  .kid-card {
+    @apply bg-white/95 backdrop-blur-sm rounded-3xl shadow-xl border-4 border-gradient-to-r from-kid-blue to-kid-purple p-6 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-kid-blue/25;
+  }
+
+  .kid-button {
+    @apply rounded-full bg-gradient-to-r from-kid-blue to-kid-purple text-white font-bold py-3 px-6 shadow-lg hover:shadow-xl transform transition-all duration-300 hover:scale-110 active:scale-95 hover:from-kid-purple hover:to-kid-pink;
+  }
+
+  .lesson-card {
+    @apply bg-white/90 backdrop-blur-sm rounded-3xl shadow-lg border-3 border-gradient-to-r from-kid-green to-kid-lime p-4 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 hover:shadow-kid-green/25;
+  }
+
+  .kid-heading {
+    @apply font-heading bg-gradient-to-r from-kid-blue via-kid-purple to-kid-pink bg-clip-text text-transparent;
+  }
+
+  .kid-text {
+    @apply font-body text-gray-700;
+  }
+
+  /* Nouveaux styles magiques */
+  .magic-glow {
+    @apply shadow-lg shadow-kid-purple/30 hover:shadow-xl hover:shadow-kid-pink/40 transition-all duration-300;
+  }
+
+  .rainbow-border {
+    @apply border-4 border-transparent bg-gradient-to-r from-kid-red via-kid-orange via-kid-yellow via-kid-green via-kid-blue via-kid-indigo to-kid-purple bg-clip-border;
+  }
+
+  .sparkle-bg {
+    background: linear-gradient(45deg, 
+      rgba(74, 144, 226, 0.1) 0%, 
+      rgba(126, 211, 33, 0.1) 25%, 
+      rgba(255, 64, 129, 0.1) 50%, 
+      rgba(144, 19, 254, 0.1) 75%, 
+      rgba(0, 188, 212, 0.1) 100%);
+  }
+}
